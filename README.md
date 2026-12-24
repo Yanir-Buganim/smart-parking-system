@@ -6,7 +6,7 @@ A collaborative systems-engineering school project describing a smart parking mo
 A motor-driven carriage moves two ultrasonic sensors to scan parking spaces. An LCD displays availability. A distance sensor and servo operate the entry barrier.
 
 ## Contribution
-Yanir programmed the moving sensor mechanism, according to the project discussion. The report names Dor Rozeman, Yanir Buganim and Uri Yehuda as collaborators.
+Yanir was responsible for the 3D modeling except the gate itself, all the electronics, and the code. His work included the system that reads the sensor, displays information, and moves the sensor. The report names Dor Rozeman, Yanir Buganim and Uri Yehuda as collaborators.
 
 ## Sensor carriage assembly
 This Onshape assembly view shows the mechanism for moving the distance sensors, not a model of the entire parking system. The source assembly currently reports a failed Part 3 instance.
